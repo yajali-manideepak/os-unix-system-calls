@@ -1,0 +1,12 @@
+Opened sample.txt for reading
+File descriptor closed
+Parent process ID: 156
+Child process ID: 157
+Child running ls -l
+total 8
+-rw-r--r-- 1 agent agent  5 Dec 21 15:37 notes.txt
+-rw-r--r-- 1 agent agent 18 Dec 21 15:37 sample.txt
+Child 157 exited with status 0
+Directory entries:
+notes.txt (5 bytes)
+sample.txt (18 bytes)

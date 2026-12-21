@@ -1,0 +1,9 @@
+PASS Compile with strict warnings
+PASS Open and close the sample file
+PASS Parent and child have different process IDs
+PASS The child runs ls -l
+PASS The parent waits for that child before listing files
+PASS Report exact file sizes using stat
+PASS Handle an empty file with a space in its name
+PASS Report a missing file
+PASS Propagate a failed exec through the child exit status
