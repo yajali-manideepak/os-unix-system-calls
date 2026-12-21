@@ -1,0 +1,1 @@
+Run `sh src/components/demo.sh` for the two-file example. Run `sh src/components/test.sh` to check the process IDs, child exit status, file sizes and error handling. Both commands start from the project root.
