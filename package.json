@@ -1,0 +1,9 @@
+{
+  "name": "os-unix-system-calls",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "sh src/components/demo.sh",
+    "test": "sh src/components/test.sh"
+  }
+}

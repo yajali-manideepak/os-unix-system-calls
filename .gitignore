@@ -1,0 +1,5 @@
+node_modules/
+*.o
+unix_syscalls
+a.out
+*.log
