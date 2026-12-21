@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UNIX System Calls</title>
+<style>
+body{margin:3rem auto;padding:0 1rem;max-width:54rem;font:16px/1.5 system-ui;color:#152738}
+h1{font-size:clamp(1.5rem,5vw,2.3rem);line-height:1.2;margin:0 0 1rem}
+h2{font-size:1.25rem;margin:2rem 0 .5rem}
+pre{color:#f1f6fc;background:#101b29;border-radius:8px;padding:1rem;font:15px/1.45 monospace;overflow:auto}
+a,small{color:#096265} small{font-weight:700;letter-spacing:.07em}
+</style>
+<main>
+<small>OPERATING SYSTEMS LAB</small>
+<h1>UNIX System Calls</h1>
+<a href="#run">Terminal output</a> &nbsp; <a href="#tests">Local checks</a>
+<h2 id="run">Terminal output</h2>
+<pre>Opened sample.txt for reading
+File descriptor closed
+Parent process ID: 156
+Child process ID: 157
+Child running ls -l
+total 8
+-rw-r--r-- 1 agent agent  5 Dec 21 15:37 notes.txt
+-rw-r--r-- 1 agent agent 18 Dec 21 15:37 sample.txt
+Child 157 exited with status 0
+Directory entries:
+notes.txt (5 bytes)
+sample.txt (18 bytes)</pre>
+<h2 id="tests">Local checks</h2>
+<pre>PASS Compile with strict warnings
+PASS Open and close the sample file
+PASS Parent and child have different process IDs
+PASS The child runs ls -l
+PASS The parent waits for that child before listing files
+PASS Report exact file sizes using stat
+PASS Handle an empty file with a space in its name
+PASS Report a missing file
+PASS Propagate a failed exec through the child exit status</pre>
+</main>
+</html>
